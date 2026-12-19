@@ -1,0 +1,16 @@
+{
+  "name": "kiosk-practice",
+  "version": "0.1.0",
+  "description": "A cashier/kiosk app to practice testing with Vitest: unit, parametrized (it.each), edge-case testing",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:verbose": "vitest run --reporter=verbose",
+    "practice": "vitest run test/practice",
+    "cli": "node cli.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^4.0.15"
+  }
+}
